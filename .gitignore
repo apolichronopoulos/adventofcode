@@ -26,7 +26,8 @@ share/python-wheels/
 *.egg
 MANIFEST
 *.iml
-.idea
+.idea/*
+!.idea/icon.svg
 .DS_Store
 
 # PyInstaller

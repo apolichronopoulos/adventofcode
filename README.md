@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/icon.png" width="128"></p>
+
 # adventofcode
 
 Personal repository for advent of code challenges
